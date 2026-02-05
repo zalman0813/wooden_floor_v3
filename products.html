@@ -9,7 +9,7 @@
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
 
     <!-- Tailwind CSS -->
@@ -20,16 +20,27 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: "#009696",
-                        "primary-dark": "#007a7a",
-                        "background-light": "#F7F5F2",
-                        "background-dark": "#1A1A1A",
-                        "surface-light": "#FFFFFF",
-                        "surface-dark": "#262626",
+                        primary: "#8B7355",
+                        "primary-dark": "#6B5344",
+                        "primary-light": "#A89078",
+                        accent: "#C4A77D",
+                        "accent-dark": "#B8956B",
+                        warm: {
+                            50: "#FAF8F5",
+                            100: "#F5F1EB",
+                            200: "#E8E4DE",
+                            300: "#D4CEC4",
+                            400: "#B8AFA3",
+                            500: "#8C8279",
+                            600: "#6B6159",
+                            700: "#4A433D",
+                            800: "#2D2924",
+                            900: "#1F1F1F",
+                        },
                     },
                     fontFamily: {
                         sans: ['"Noto Sans TC"', 'sans-serif'],
-                        serif: ['"Playfair Display"', 'serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
                     },
                 },
             },
@@ -40,50 +51,45 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="bg-gray-50 text-gray-800 transition-colors duration-300 font-sans">
+<body class="bg-warm-50 text-warm-900 font-sans antialiased">
 
     <!-- Fixed Social Links -->
-    <div class="fixed right-0 top-1/2 transform -translate-y-1/2 z-50 flex flex-col gap-2">
-        <a href="https://www.facebook.com/YUANXU.WoodFlooring" target="_blank" class="bg-white hover:bg-primary hover:text-white p-3 shadow-lg transition-all rounded-l-md group border border-gray-100">
-            <span class="material-icons-outlined text-gray-600 group-hover:text-white">facebook</span>
+    <div class="fixed right-0 top-1/2 transform -translate-y-1/2 z-40 flex flex-col gap-1">
+        <a href="https://www.facebook.com/YUANXU.WoodFlooring" target="_blank" class="bg-white hover:bg-primary p-3 shadow-lg transition-all duration-300 group border-l border-y border-warm-200 rounded-l-lg">
+            <span class="material-icons-outlined text-warm-500 group-hover:text-white text-xl">facebook</span>
         </a>
-        <a href="https://line.me/ti/p/" target="_blank" class="bg-white hover:bg-primary hover:text-white p-3 shadow-lg transition-all rounded-l-md group border border-gray-100">
-            <span class="material-icons-outlined text-gray-600 group-hover:text-white">chat_bubble</span>
+        <a href="https://line.me/ti/p/" target="_blank" class="bg-white hover:bg-primary p-3 shadow-lg transition-all duration-300 group border-l border-y border-warm-200 rounded-l-lg">
+            <span class="material-icons-outlined text-warm-500 group-hover:text-white text-xl">chat_bubble</span>
         </a>
-        <a href="tel:0930111427" class="bg-white hover:bg-primary hover:text-white p-3 shadow-lg transition-all rounded-l-md group border border-gray-100">
-            <span class="material-icons-outlined text-gray-600 group-hover:text-white">phone</span>
+        <a href="tel:0930111427" class="bg-white hover:bg-primary p-3 shadow-lg transition-all duration-300 group border-l border-y border-warm-200 rounded-l-lg">
+            <span class="material-icons-outlined text-warm-500 group-hover:text-white text-xl">phone</span>
         </a>
     </div>
 
     <!-- Navigation -->
-    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-white shadow-sm border-b border-gray-100">
-        <div class="max-w-[1920px] mx-auto px-6 py-4 flex justify-between items-center">
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-white shadow-sm border-b border-warm-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex justify-between items-center">
             <!-- Logo -->
-            <a href="index.html" class="flex items-center gap-2">
-                <div class="logo-box text-primary font-serif text-2xl tracking-widest font-bold border-2 border-primary px-3 py-1">
-                    YX
-                </div>
-                <div class="text-gray-800 font-bold tracking-widest hidden md:block">
-                    YUAN XU
-                    <span class="block text-[10px] font-normal tracking-[0.3em] text-gray-500">原緒地板</span>
-                </div>
+            <a href="index.html" class="flex items-center gap-3">
+                <span class="text-warm-900 font-serif text-2xl tracking-wide font-medium">原緒</span>
+                <span class="text-warm-500 text-xs tracking-[0.2em] uppercase hidden sm:block">Yuan Xu</span>
             </a>
 
             <!-- Desktop Menu -->
-            <div class="hidden md:flex items-center gap-8 lg:gap-12">
-                <a class="text-gray-600 hover:text-primary transition-colors text-sm tracking-widest font-medium" href="index.html">首頁</a>
-                <a class="text-primary text-sm tracking-widest font-medium" href="products.html">產品總覽</a>
-                <a class="text-gray-600 hover:text-primary transition-colors text-sm tracking-widest font-medium" href="index.html#categories">產品分類</a>
-                <a class="text-gray-600 hover:text-primary transition-colors text-sm tracking-widest font-medium" href="index.html#about">關於我們</a>
-                <a class="text-gray-600 hover:text-primary transition-colors text-sm tracking-widest font-medium" href="index.html#contact">聯絡我們</a>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-warm-600 hover:text-primary transition-colors text-sm tracking-wider" href="index.html">首頁</a>
+                <a class="text-primary text-sm tracking-wider font-medium" href="products.html">產品總覽</a>
+                <a class="text-warm-600 hover:text-primary transition-colors text-sm tracking-wider" href="index.html#categories">產品分類</a>
+                <a class="text-warm-600 hover:text-primary transition-colors text-sm tracking-wider" href="index.html#about">關於我們</a>
+                <a class="text-warm-600 hover:text-primary transition-colors text-sm tracking-wider" href="index.html#contact">聯絡資訊</a>
             </div>
 
             <!-- Right Icons -->
-            <div class="flex items-center gap-4 text-gray-600">
-                <button id="searchBtn" class="hover:text-primary transition-colors">
+            <div class="flex items-center gap-3">
+                <button id="searchBtn" class="text-warm-600 hover:text-primary transition-colors p-2">
                     <span class="material-icons-outlined">search</span>
                 </button>
-                <button id="mobileMenuBtn" class="md:hidden hover:text-primary transition-colors">
+                <button id="mobileMenuBtn" class="md:hidden text-warm-600 hover:text-primary transition-colors p-2">
                     <span class="material-icons-outlined">menu</span>
                 </button>
             </div>
@@ -91,228 +97,176 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-white z-[60] flex flex-col">
-        <div class="flex justify-between items-center p-6 border-b border-gray-100">
-            <div class="flex items-center gap-2">
-                <div class="text-primary font-serif text-xl tracking-widest font-bold border-2 border-primary px-2 py-0.5">YX</div>
-                <div class="text-gray-800 font-bold tracking-widest">原緒地板</div>
-            </div>
-            <button id="mobileMenuClose" class="text-gray-600 hover:text-primary">
-                <span class="material-icons-outlined text-3xl">close</span>
+    <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-warm-50 z-[60] flex flex-col">
+        <div class="flex justify-between items-center p-6 border-b border-warm-200">
+            <span class="font-serif text-2xl text-warm-900">原緒地板</span>
+            <button id="mobileMenuClose" class="text-warm-600 hover:text-primary p-2">
+                <span class="material-icons-outlined text-2xl">close</span>
             </button>
         </div>
         <div class="flex flex-col items-center justify-center flex-1 gap-8">
-            <a href="index.html" class="text-gray-700 text-2xl tracking-widest hover:text-primary transition-colors">首頁</a>
-            <a href="products.html" class="text-primary text-2xl tracking-widest">產品總覽</a>
-            <a href="index.html#categories" class="text-gray-700 text-2xl tracking-widest hover:text-primary transition-colors">產品分類</a>
-            <a href="index.html#about" class="text-gray-700 text-2xl tracking-widest hover:text-primary transition-colors">關於我們</a>
-            <a href="index.html#contact" class="text-gray-700 text-2xl tracking-widest hover:text-primary transition-colors">聯絡我們</a>
+            <a href="index.html" class="text-warm-700 text-xl tracking-wider hover:text-primary transition-colors">首頁</a>
+            <a href="products.html" class="text-primary text-xl tracking-wider font-medium">產品總覽</a>
+            <a href="index.html#categories" class="text-warm-700 text-xl tracking-wider hover:text-primary transition-colors">產品分類</a>
+            <a href="index.html#about" class="text-warm-700 text-xl tracking-wider hover:text-primary transition-colors">關於我們</a>
+            <a href="index.html#contact" class="text-warm-700 text-xl tracking-wider hover:text-primary transition-colors">聯絡資訊</a>
         </div>
-        <div class="p-6 text-center border-t border-gray-100">
-            <p class="text-gray-400 text-sm mb-2">聯絡電話</p>
-            <a href="tel:0930111427" class="text-primary text-xl">0930-111427</a>
+        <div class="p-6 text-center border-t border-warm-200">
+            <p class="text-warm-500 text-sm mb-2">聯絡電話</p>
+            <a href="tel:0930111427" class="text-primary text-lg font-medium">0930-111-427</a>
         </div>
     </div>
 
-    <!-- Search Slide Panel -->
+    <!-- Search Panel -->
     <div id="searchPanel" class="search-panel">
         <div class="search-panel-backdrop"></div>
         <div class="search-panel-content">
-            <!-- Header -->
             <div class="search-panel-header">
                 <h3>產品搜尋 <span>Search</span></h3>
                 <button id="searchPanelClose">
                     <span class="material-icons-outlined">close</span>
                 </button>
             </div>
-
-            <!-- Keyword Search -->
-            <div class="search-panel-keyword">
-                <label>產品關鍵字</label>
-                <div class="search-input-wrapper">
-                    <input type="text" id="searchKeyword" placeholder="請輸入產品關鍵字、產品編號">
-                    <button id="searchSubmitBtn">SEARCH</button>
+            <div class="mb-6">
+                <label class="block text-sm text-warm-600 mb-2">關鍵字搜尋</label>
+                <div class="flex gap-2">
+                    <input type="text" id="searchKeyword" placeholder="輸入產品名稱或編號" class="flex-1 px-4 py-3 border border-warm-200 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary text-sm">
+                    <button id="searchSubmitBtn" class="px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary-dark transition-colors text-sm font-medium">
+                        搜尋
+                    </button>
                 </div>
             </div>
-
-            <!-- Category Filter -->
-            <div class="search-panel-filter">
-                <label>類別</label>
-                <div class="filter-options">
+            <div class="search-panel-filter mb-4">
+                <label class="block text-sm text-warm-700 font-medium mb-3">類別</label>
+                <div class="filter-options flex flex-wrap gap-2">
                     <button data-filter="category" data-value="all" class="active">全部</button>
                     <button data-filter="category" data-value="eco-wood">健康環保木地板</button>
                     <button data-filter="category" data-value="waterproof">無機防水超耐磨</button>
                     <button data-filter="category" data-value="spc">SPC 石塑</button>
                     <button data-filter="category" data-value="island">海島型超耐磨</button>
                     <button data-filter="category" data-value="import">進口品牌</button>
-                    <button data-filter="category" data-value="outdoor">防水戶外材</button>
                 </div>
             </div>
-
-            <!-- Space Filter -->
-            <div class="search-panel-filter">
-                <label>空間</label>
-                <div class="filter-options">
-                    <button data-filter="space" data-value="all" class="active">全部空間</button>
+            <div class="search-panel-filter mb-4">
+                <label class="block text-sm text-warm-700 font-medium mb-3">空間</label>
+                <div class="filter-options flex flex-wrap gap-2">
+                    <button data-filter="space" data-value="all" class="active">全部</button>
                     <button data-filter="space" data-value="living">客廳</button>
                     <button data-filter="space" data-value="bedroom">臥室</button>
-                    <button data-filter="space" data-value="study">書房</button>
-                    <button data-filter="space" data-value="bathroom">衛浴</button>
                     <button data-filter="space" data-value="commercial">商業空間</button>
                     <button data-filter="space" data-value="outdoor">戶外空間</button>
                 </div>
             </div>
-
-            <!-- Texture Filter -->
-            <div class="search-panel-filter">
-                <label>紋理</label>
-                <div class="filter-options">
-                    <button data-filter="texture" data-value="all" class="active">全部</button>
-                    <button data-filter="texture" data-value="oak">橡木紋</button>
-                    <button data-filter="texture" data-value="walnut">胡桃木紋</button>
-                    <button data-filter="texture" data-value="teak">柚木紋</button>
-                    <button data-filter="texture" data-value="grey-oak">灰橡紋</button>
-                    <button data-filter="texture" data-value="natural">原木紋</button>
-                </div>
-            </div>
-
-            <!-- Search Button -->
-            <div class="search-panel-submit">
-                <button id="searchPanelSubmit">搜尋產品</button>
+            <div class="mt-8 pt-6 border-t border-warm-200">
+                <button id="searchPanelSubmit" class="w-full py-4 bg-primary text-white rounded-lg hover:bg-primary-dark transition-colors font-medium tracking-wider">
+                    搜尋產品
+                </button>
             </div>
         </div>
     </div>
 
     <!-- Main Content -->
-    <main class="pt-20 pb-20">
+    <main class="pt-20">
         <!-- Page Header -->
-        <div class="max-w-[1920px] mx-auto px-6 py-8">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                <div>
-                    <h1 class="text-3xl md:text-4xl font-bold text-gray-900">
-                        <span class="font-serif">Products</span>
-                        <span class="text-2xl md:text-3xl font-normal">產品總覽</span>
-                    </h1>
+        <div class="bg-warm-100 py-16 lg:py-20">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                    <div>
+                        <nav class="flex items-center text-sm text-warm-500 mb-4">
+                            <a href="index.html" class="hover:text-primary transition-colors">首頁</a>
+                            <span class="mx-2">/</span>
+                            <span class="text-warm-900">產品總覽</span>
+                        </nav>
+                        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl text-warm-900">Products</h1>
+                        <p class="text-warm-600 mt-4 text-lg">探索我們精選的木地板系列</p>
+                    </div>
                 </div>
-                <!-- Breadcrumb -->
-                <nav class="flex items-center text-sm text-gray-500">
-                    <span class="material-icons-outlined text-base mr-1">home</span>
-                    <a href="index.html" class="hover:text-primary transition-colors">首頁</a>
-                    <span class="mx-2">/</span>
-                    <span class="text-primary font-medium">產品總覽</span>
-                </nav>
             </div>
         </div>
 
-        <!-- Horizontal Filters Section -->
-        <div class="bg-gray-100 border-y border-gray-200">
-            <div class="max-w-[1920px] mx-auto px-6 py-6">
+        <!-- Filters Section -->
+        <div class="sticky top-[68px] z-30 bg-white border-b border-warm-200 shadow-sm">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4">
                 <!-- Filter Rows -->
-                <div class="space-y-4">
-                    <!-- Category Filter Row -->
-                    <div class="flex flex-wrap items-center gap-2 md:gap-4">
-                        <span class="text-sm font-medium text-gray-700 w-20 flex-shrink-0">產品分類</span>
-                        <div class="flex flex-wrap gap-2 md:gap-3">
-                            <button class="filter-tag active text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="all">全部</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="eco-wood">健康環保木地板</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="waterproof">無機防水超耐磨</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="spc">SPC 石塑</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="island">海島型超耐磨</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="import">進口品牌</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="category" data-value="outdoor">防水戶外材</button>
+                <div class="space-y-3">
+                    <!-- Category Filter -->
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="text-sm text-warm-500 w-16 flex-shrink-0">分類</span>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="filter-tag active" data-filter="category" data-value="all">全部</button>
+                            <button class="filter-tag" data-filter="category" data-value="eco-wood">健康環保</button>
+                            <button class="filter-tag" data-filter="category" data-value="waterproof">防水超耐磨</button>
+                            <button class="filter-tag" data-filter="category" data-value="spc">SPC 石塑</button>
+                            <button class="filter-tag" data-filter="category" data-value="island">海島型</button>
+                            <button class="filter-tag" data-filter="category" data-value="import">進口品牌</button>
                         </div>
                     </div>
 
-                    <!-- Brand Filter Row -->
-                    <div class="flex flex-wrap items-center gap-2 md:gap-4">
-                        <span class="text-sm font-medium text-gray-700 w-20 flex-shrink-0">品牌</span>
-                        <div class="flex flex-wrap gap-2 md:gap-3">
-                            <button class="filter-tag active text-sm px-3 py-1.5 rounded transition-colors" data-filter="brand" data-value="all">全部</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="brand" data-value="vitality">比利時 Vitality</button>
+                    <!-- Brand & Space Filters -->
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="text-sm text-warm-500 w-16 flex-shrink-0">品牌</span>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="filter-tag active" data-filter="brand" data-value="all">全部</button>
+                            <button class="filter-tag" data-filter="brand" data-value="vitality">比利時 Vitality</button>
                         </div>
-                    </div>
-
-                    <!-- Space Filter Row -->
-                    <div class="flex flex-wrap items-center gap-2 md:gap-4">
-                        <span class="text-sm font-medium text-gray-700 w-20 flex-shrink-0">空間分類</span>
-                        <div class="flex flex-wrap gap-2 md:gap-3">
-                            <button class="filter-tag active text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="all">全部</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="living">客廳</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="bedroom">臥室</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="study">書房</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="bathroom">衛浴</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="commercial">商業空間</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="space" data-value="outdoor">戶外空間</button>
-                        </div>
-                    </div>
-
-                    <!-- Texture Filter Row -->
-                    <div class="flex flex-wrap items-center gap-2 md:gap-4">
-                        <span class="text-sm font-medium text-gray-700 w-20 flex-shrink-0">紋理分類</span>
-                        <div class="flex flex-wrap gap-2 md:gap-3">
-                            <button class="filter-tag active text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="all">全部</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="oak">橡木紋</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="walnut">胡桃木紋</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="teak">柚木紋</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="grey-oak">灰橡紋</button>
-                            <button class="filter-tag text-sm px-3 py-1.5 rounded transition-colors" data-filter="texture" data-value="natural">原木紋</button>
+                        <span class="text-warm-300 mx-2 hidden md:inline">|</span>
+                        <span class="text-sm text-warm-500 w-16 flex-shrink-0 md:w-auto">空間</span>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="filter-tag active" data-filter="space" data-value="all">全部</button>
+                            <button class="filter-tag" data-filter="space" data-value="living">客廳</button>
+                            <button class="filter-tag" data-filter="space" data-value="bedroom">臥室</button>
+                            <button class="filter-tag" data-filter="space" data-value="commercial">商業</button>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="max-w-[1920px] mx-auto px-6 pt-8">
-            <!-- Search & Sort Bar -->
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+        <!-- Products Section -->
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 lg:py-16">
+            <!-- Toolbar -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-10">
                 <div class="flex items-center gap-4">
                     <!-- Series Dropdown -->
-                    <select id="seriesSelect" class="text-sm border border-gray-300 rounded px-4 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary bg-white min-w-[180px]">
-                        <option value="">所有系列 (50)</option>
+                    <select id="seriesSelect" class="text-sm border border-warm-200 rounded-lg px-4 py-2.5 focus:border-primary focus:ring-1 focus:ring-primary bg-white min-w-[180px]">
+                        <option value="">所有系列</option>
                         <option value="vitality-6320">活力精品系列 (6320)</option>
                         <option value="vitality-6450">活力新寬版系列 (6450)</option>
                         <option value="vitality-6060">新精選系列 (6060)</option>
                         <option value="vitality-6190">新豪華系列 (6190)</option>
                     </select>
                     <!-- Search -->
-                    <div class="relative">
-                        <input type="text" id="filterSearch" placeholder="請輸入關鍵字" class="w-64 border border-gray-300 rounded px-4 py-2.5 text-sm focus:border-primary focus:ring-1 focus:ring-primary pr-10">
-                        <button class="absolute right-0 top-0 h-full px-3 bg-primary text-white rounded-r hover:bg-primary-dark transition-colors">
-                            <span class="material-icons-outlined text-lg">search</span>
-                        </button>
+                    <div class="relative hidden sm:block">
+                        <input type="text" id="filterSearch" placeholder="搜尋產品..." class="w-48 lg:w-64 border border-warm-200 rounded-lg px-4 py-2.5 text-sm focus:border-primary focus:ring-1 focus:ring-primary pr-10">
+                        <span class="material-icons-outlined absolute right-3 top-1/2 -translate-y-1/2 text-warm-400 text-lg">search</span>
                     </div>
                 </div>
 
                 <!-- View Toggle -->
-                <div class="flex items-center gap-4">
-                    <span class="text-sm text-gray-500">
-                        <span class="material-icons-outlined text-base align-middle mr-1">grid_view</span>
-                        檢視
-                    </span>
-                    <div class="flex items-center gap-1 text-sm">
-                        <button class="view-mode-btn active px-3 py-1.5 rounded transition-colors" data-mode="product">產品</button>
-                        <span class="text-gray-300">|</span>
-                        <button class="view-mode-btn px-3 py-1.5 rounded transition-colors" data-mode="variant">型號</button>
-                    </div>
+                <div class="flex items-center gap-2 text-sm">
+                    <span class="text-warm-500">檢視</span>
+                    <button class="view-mode-btn active px-3 py-1.5" data-mode="product">產品</button>
+                    <span class="text-warm-300">|</span>
+                    <button class="view-mode-btn px-3 py-1.5" data-mode="variant">型號</button>
                 </div>
             </div>
 
-            <!-- Products Grid - Dynamic loaded from products-data.js -->
-            <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Products Grid -->
+            <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
                 <!-- Products will be loaded dynamically -->
             </div>
 
             <!-- Pagination -->
             <div class="flex justify-center items-center gap-2 mt-16">
-                <button class="pagination-btn rounded">
+                <button class="pagination-btn">
                     <span class="material-icons-outlined">chevron_left</span>
                 </button>
-                <button class="pagination-btn rounded active">1</button>
-                <button class="pagination-btn rounded">2</button>
-                <button class="pagination-btn rounded">3</button>
-                <span class="px-2 text-gray-400">...</span>
-                <button class="pagination-btn rounded">10</button>
-                <button class="pagination-btn rounded">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <span class="px-2 text-warm-400">...</span>
+                <button class="pagination-btn">10</button>
+                <button class="pagination-btn">
                     <span class="material-icons-outlined">chevron_right</span>
                 </button>
             </div>
@@ -320,60 +274,56 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-gray-200 pt-20 pb-10">
-        <div class="max-w-[1920px] mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
-            <div class="md:col-span-1">
-                <div class="flex items-center gap-2 mb-6">
-                    <div class="font-serif text-xl tracking-widest font-bold border-2 border-primary text-primary px-2 py-0.5">YX</div>
-                    <div class="font-bold tracking-widest text-gray-800">
-                        YUAN XU
-                        <span class="block text-[10px] font-normal tracking-[0.2em] text-gray-500">原緒地板</span>
+    <footer class="bg-warm-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <h3 class="font-serif text-3xl mb-4">原緒地板</h3>
+                    <p class="text-warm-400 text-sm leading-relaxed mb-6">
+                        專注於高品質木地板的供應與施工服務，提供健康環保、美觀耐用的地板解決方案。
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/YUANXU.WoodFlooring" target="_blank" class="w-10 h-10 rounded-full bg-warm-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <span class="material-icons-outlined text-lg">facebook</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-warm-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <span class="material-icons-outlined text-lg">chat_bubble</span>
+                        </a>
                     </div>
                 </div>
-                <p class="text-gray-500 text-sm leading-relaxed mb-6">
-                    專注於高品質木地板的供應與施工服務，提供健康環保、美觀耐用的地板解決方案。
-                </p>
-                <div class="flex gap-4">
-                    <a href="https://www.facebook.com/YUANXU.WoodFlooring" target="_blank" class="text-gray-400 hover:text-primary transition-colors">
-                        <span class="material-icons-outlined">facebook</span>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
-                        <span class="material-icons-outlined">chat_bubble</span>
-                    </a>
-                </div>
-            </div>
 
-            <div>
-                <h4 class="text-primary font-bold tracking-widest uppercase mb-6 text-sm">快速連結</h4>
-                <ul class="space-y-4 text-sm text-gray-500">
-                    <li><a href="index.html" class="hover:text-primary transition-colors">首頁</a></li>
-                    <li><a href="products.html" class="hover:text-primary transition-colors">產品總覽</a></li>
-                    <li><a href="index.html#categories" class="hover:text-primary transition-colors">產品分類</a></li>
-                    <li><a href="index.html#about" class="hover:text-primary transition-colors">關於我們</a></li>
-                    <li><a href="index.html#contact" class="hover:text-primary transition-colors">聯絡我們</a></li>
-                </ul>
-            </div>
-
-            <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+                <!-- Quick Links -->
                 <div>
-                    <h4 class="text-primary font-bold tracking-widest uppercase mb-6 text-sm">桃園門市</h4>
-                    <p class="text-gray-500 text-sm mb-2">桃園市桃園區春日路461號</p>
-                    <p class="text-gray-500 text-sm mb-4">
-                        <a href="tel:0930111427" class="hover:text-primary transition-colors">0930-111427</a>
-                    </p>
+                    <h4 class="text-accent text-sm tracking-[0.2em] uppercase mb-6 font-medium">快速連結</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="index.html" class="text-warm-400 hover:text-white transition-colors">首頁</a></li>
+                        <li><a href="products.html" class="text-warm-400 hover:text-white transition-colors">產品總覽</a></li>
+                        <li><a href="index.html#categories" class="text-warm-400 hover:text-white transition-colors">產品分類</a></li>
+                        <li><a href="index.html#about" class="text-warm-400 hover:text-white transition-colors">關於我們</a></li>
+                        <li><a href="index.html#contact" class="text-warm-400 hover:text-white transition-colors">聯絡我們</a></li>
+                    </ul>
                 </div>
+
+                <!-- Taoyuan Store -->
                 <div>
-                    <h4 class="text-primary font-bold tracking-widest uppercase mb-6 text-sm">板橋倉庫</h4>
-                    <p class="text-gray-500 text-sm mb-2">新北市板橋區僑中一街168號</p>
-                    <p class="text-gray-500 text-sm mb-4">
-                        <a href="tel:0930111427" class="hover:text-primary transition-colors">0930-111427</a>
-                    </p>
+                    <h4 class="text-accent text-sm tracking-[0.2em] uppercase mb-6 font-medium">桃園門市</h4>
+                    <p class="text-warm-400 text-sm mb-2">桃園市桃園區春日路461號</p>
+                    <a href="tel:0930111427" class="text-warm-400 hover:text-white transition-colors text-sm">0930-111-427</a>
+                </div>
+
+                <!-- Banqiao Warehouse -->
+                <div>
+                    <h4 class="text-accent text-sm tracking-[0.2em] uppercase mb-6 font-medium">板橋倉庫</h4>
+                    <p class="text-warm-400 text-sm mb-2">新北市板橋區僑中一街168號</p>
+                    <a href="tel:0930111427" class="text-warm-400 hover:text-white transition-colors text-sm">0930-111-427</a>
                 </div>
             </div>
-        </div>
 
-        <div class="border-t border-gray-200 mt-16 pt-8 text-center">
-            <p class="text-gray-400 text-xs">&copy; 2024 YUAN XU 原緒地板有限公司. All Rights Reserved.</p>
+            <!-- Copyright -->
+            <div class="border-t border-warm-800 pt-8 text-center">
+                <p class="text-warm-500 text-xs">&copy; 2024 YUAN XU 原緒地板有限公司. All Rights Reserved.</p>
+            </div>
         </div>
     </footer>
 
