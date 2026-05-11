@@ -19,3 +19,4 @@ upload-to-cloudinary.js
 
 # Playwright
 .playwright-mcp/
+.vercel
